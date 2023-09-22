@@ -10,3 +10,8 @@ in the MMA.
 
 
 ![Graphical Abstract](https://github.com/joseurquiza88/Exposure-model/assets/51218807/0fd520a3-f139-404f-a607-f259deac2815)
+
+
+# Leafleat map with total exposure:
+
+![05_pie_fast_exp_V2](https://github.com/joseurquiza88/Exposure-model/assets/51218807/3a2a956c-5fad-450a-b008-8abe22bcc172)
