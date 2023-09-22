@@ -8,4 +8,5 @@ residential location  , and (ii) dynamic exposure assessed based on the location
 and trips. Finally, we compared both models with considering specific movements for one standard working day , according to the ODS 
 in the MMA.
 
-![graphical_abstract-modelo_mob](https://github.com/joseurquiza88/Exposure-model/assets/51218807/f8f90efb-1d39-4afe-9d57-7c483b8e483f)
+
+![Graphical Abstract](https://github.com/joseurquiza88/Exposure-model/assets/51218807/0fd520a3-f139-404f-a607-f259deac2815)
