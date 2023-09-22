@@ -15,3 +15,10 @@ in the MMA.
 # Leafleat map with total exposure:
 
 ![05_pie_fast_exp_V2](https://github.com/joseurquiza88/Exposure-model/assets/51218807/3a2a956c-5fad-450a-b008-8abe22bcc172)
+
+# Hourly exposure figure
+
+![fig_08](https://github.com/joseurquiza88/Exposure-model/assets/51218807/fa6c9bdd-1fba-473d-a215-c389ad03b1b8)
+
+# Movements with the TomTom API
+![04_car_fast_03D](https://github.com/joseurquiza88/Exposure-model/assets/51218807/cd76d817-656b-4774-a919-c3d0e8b789c3)
